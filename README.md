@@ -27,4 +27,6 @@ Needs an Apple Silicon Mac with macOS 14 or newer.
 
 Paste YouTube video or playlist links and press **Start**. Pick vocals or plain download for each link, then tick the ones that need subtitles and draw a box around them. Save folders are in **Settings**.
 
+**From a channel:** paste one channel link and press **Start**, then go through its videos one at a time. **←** or **→** skips, **↑** picks, **↓** goes back, and **Done** downloads your picks.
+
 Only download content you have the right to use.
